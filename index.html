@@ -330,7 +330,6 @@ function(a,b,c){if(!Vd(b))throw Error(m(200));return Wd(null,a,b,!1,c)};Q.unmoun
 
 </script>
 <script>
-import { jsxDEV as _jsxDEV } from "react/jsx-dev-runtime";
 const {
   useState,
   useEffect,
@@ -799,64 +798,56 @@ function StatBar({
   color,
   value
 }) {
-  return /*#__PURE__*/_jsxDEV("div", {
+  return /*#__PURE__*/React.createElement("div", {
     className: "flex items-center gap-3 px-3 py-2.5",
     style: {
       background: T.void,
       border: `1px solid ${T.steelSoft}`
-    },
-    children: [/*#__PURE__*/_jsxDEV("div", {
-      className: "w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0",
-      style: {
-        background: T.panel,
-        border: `1px solid ${color}`
-      },
-      children: /*#__PURE__*/_jsxDEV(Icon, {
-        size: 16,
-        style: {
-          color
-        }
-      }, void 0, false)
-    }, void 0, false), /*#__PURE__*/_jsxDEV("div", {
-      className: "flex-1 min-w-0",
-      children: [/*#__PURE__*/_jsxDEV("div", {
-        className: "flex items-baseline justify-between gap-2",
-        children: [/*#__PURE__*/_jsxDEV("span", {
-          className: "text-xs uppercase",
-          style: {
-            color: T.mist,
-            letterSpacing: '0.1em'
-          },
-          children: label
-        }, void 0, false), /*#__PURE__*/_jsxDEV("span", {
-          className: "text-xs font-bold flex-shrink-0",
-          style: {
-            color
-          },
-          children: ["Lv.", level]
-        }, void 0, true)]
-      }, void 0, true), /*#__PURE__*/_jsxDEV("div", {
-        className: "h-1 rounded-full mt-1.5 overflow-hidden",
-        style: {
-          background: T.steelSoft
-        },
-        children: /*#__PURE__*/_jsxDEV("div", {
-          className: "h-full rounded-full",
-          style: {
-            width: `${Math.round(value * 100)}%`,
-            background: color,
-            transition: 'width 0.6s ease'
-          }
-        }, void 0, false)
-      }, void 0, false), /*#__PURE__*/_jsxDEV("div", {
-        className: "text-xs mt-1 truncate",
-        style: {
-          color: T.mistDim
-        },
-        children: title
-      }, void 0, false)]
-    }, void 0, true)]
-  }, void 0, true);
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0",
+    style: {
+      background: T.panel,
+      border: `1px solid ${color}`
+    }
+  }, /*#__PURE__*/React.createElement(Icon, {
+    size: 16,
+    style: {
+      color
+    }
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "flex-1 min-w-0"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-baseline justify-between gap-2"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "text-xs uppercase",
+    style: {
+      color: T.mist,
+      letterSpacing: '0.1em'
+    }
+  }, label), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs font-bold flex-shrink-0",
+    style: {
+      color
+    }
+  }, "Lv.", level)), /*#__PURE__*/React.createElement("div", {
+    className: "h-1 rounded-full mt-1.5 overflow-hidden",
+    style: {
+      background: T.steelSoft
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "h-full rounded-full",
+    style: {
+      width: `${Math.round(value * 100)}%`,
+      background: color,
+      transition: 'width 0.6s ease'
+    }
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "text-xs mt-1 truncate",
+    style: {
+      color: T.mistDim
+    }
+  }, title)));
 }
 function CourseCard({
   course,
@@ -869,114 +860,99 @@ function CourseCard({
   const rank = computeRank(course.hours);
   const pct = computeProgressPct(course.hours);
   const hoursToNext = rank >= 10 ? 0 : rank * RANK_HOURS - course.hours;
-  return /*#__PURE__*/_jsxDEV("div", {
+  return /*#__PURE__*/React.createElement("div", {
     className: "relative p-4 sm:p-5",
     style: {
       background: `linear-gradient(to bottom right, ${T.midnight}, ${T.panel})`,
       border: `1px solid ${T.steel}`,
       clipPath: 'polygon(0 0, 100% 0, 100% 100%, 14px 100%, 0 calc(100% - 14px))'
-    },
-    children: [/*#__PURE__*/_jsxDEV("div", {
-      className: "absolute top-0 right-0",
-      style: {
-        width: 0,
-        height: 0,
-        borderTop: `36px solid ${arcana.color}`,
-        borderLeft: '36px solid transparent',
-        opacity: 0.9
-      }
-    }, void 0, false), /*#__PURE__*/_jsxDEV("div", {
-      className: "flex items-center gap-3",
-      children: [/*#__PURE__*/_jsxDEV("div", {
-        className: "w-11 h-11 rounded-full flex items-center justify-center flex-shrink-0",
-        style: {
-          border: `2px solid ${arcana.color}`,
-          boxShadow: `0 0 12px ${arcana.color}66`
-        },
-        children: /*#__PURE__*/_jsxDEV(Icon, {
-          size: 20,
-          style: {
-            color: arcana.color
-          }
-        }, void 0, false)
-      }, void 0, false), /*#__PURE__*/_jsxDEV("div", {
-        className: "min-w-0 flex-1",
-        children: [/*#__PURE__*/_jsxDEV("div", {
-          className: "text-xs uppercase font-semibold",
-          style: {
-            color: arcana.color,
-            letterSpacing: '0.18em'
-          },
-          children: arcana.label
-        }, void 0, false), /*#__PURE__*/_jsxDEV("div", {
-          className: "font-semibold text-sm sm:text-base truncate",
-          style: {
-            color: T.white,
-            fontFamily: FONT_BODY
-          },
-          children: course.name
-        }, void 0, false)]
-      }, void 0, true), /*#__PURE__*/_jsxDEV("div", {
-        className: "text-right flex-shrink-0",
-        children: [/*#__PURE__*/_jsxDEV("div", {
-          className: "text-2xl font-bold",
-          style: {
-            color: T.white,
-            fontFamily: FONT_DISPLAY
-          },
-          children: ROMAN[rank]
-        }, void 0, false), /*#__PURE__*/_jsxDEV("div", {
-          className: "text-xs uppercase",
-          style: {
-            color: T.mistDim
-          },
-          children: "Rank"
-        }, void 0, false)]
-      }, void 0, true)]
-    }, void 0, true), /*#__PURE__*/_jsxDEV("div", {
-      className: "h-1.5 rounded-full mt-3 overflow-hidden",
-      style: {
-        background: T.void
-      },
-      children: /*#__PURE__*/_jsxDEV("div", {
-        className: "h-full rounded-full",
-        style: {
-          width: `${pct}%`,
-          background: arcana.color,
-          transition: 'width 0.6s ease'
-        }
-      }, void 0, false)
-    }, void 0, false), /*#__PURE__*/_jsxDEV("div", {
-      className: "flex items-center justify-between mt-2 gap-2",
-      children: [/*#__PURE__*/_jsxDEV("span", {
-        className: "text-xs",
-        style: {
-          color: T.mist
-        },
-        children: [course.hours.toFixed(1), "h estudadas", rank < 10 ? ` · ${hoursToNext.toFixed(1)}h p/ próx. rank` : ' · rank máximo']
-      }, void 0, true), /*#__PURE__*/_jsxDEV("div", {
-        className: "flex items-center gap-2 flex-shrink-0",
-        children: [/*#__PURE__*/_jsxDEV("button", {
-          onClick: () => onAddHours(course.id, 0.5),
-          className: "text-xs font-semibold px-2 py-1 rounded",
-          style: {
-            color: T.void,
-            background: arcana.color
-          },
-          children: "+30min"
-        }, void 0, false), canDelete && /*#__PURE__*/_jsxDEV("button", {
-          onClick: () => onDelete(course.id),
-          "aria-label": `Remover ${course.name}`,
-          style: {
-            color: T.mistDim
-          },
-          children: /*#__PURE__*/_jsxDEV(Trash2, {
-            size: 14
-          }, void 0, false)
-        }, void 0, false)]
-      }, void 0, true)]
-    }, void 0, true)]
-  }, void 0, true);
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "absolute top-0 right-0",
+    style: {
+      width: 0,
+      height: 0,
+      borderTop: `36px solid ${arcana.color}`,
+      borderLeft: '36px solid transparent',
+      opacity: 0.9
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-3"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "w-11 h-11 rounded-full flex items-center justify-center flex-shrink-0",
+    style: {
+      border: `2px solid ${arcana.color}`,
+      boxShadow: `0 0 12px ${arcana.color}66`
+    }
+  }, /*#__PURE__*/React.createElement(Icon, {
+    size: 20,
+    style: {
+      color: arcana.color
+    }
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "min-w-0 flex-1"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "text-xs uppercase font-semibold",
+    style: {
+      color: arcana.color,
+      letterSpacing: '0.18em'
+    }
+  }, arcana.label), /*#__PURE__*/React.createElement("div", {
+    className: "font-semibold text-sm sm:text-base truncate",
+    style: {
+      color: T.white,
+      fontFamily: FONT_BODY
+    }
+  }, course.name)), /*#__PURE__*/React.createElement("div", {
+    className: "text-right flex-shrink-0"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "text-2xl font-bold",
+    style: {
+      color: T.white,
+      fontFamily: FONT_DISPLAY
+    }
+  }, ROMAN[rank]), /*#__PURE__*/React.createElement("div", {
+    className: "text-xs uppercase",
+    style: {
+      color: T.mistDim
+    }
+  }, "Rank"))), /*#__PURE__*/React.createElement("div", {
+    className: "h-1.5 rounded-full mt-3 overflow-hidden",
+    style: {
+      background: T.void
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "h-full rounded-full",
+    style: {
+      width: `${pct}%`,
+      background: arcana.color,
+      transition: 'width 0.6s ease'
+    }
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center justify-between mt-2 gap-2"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "text-xs",
+    style: {
+      color: T.mist
+    }
+  }, course.hours.toFixed(1), "h estudadas", rank < 10 ? ` · ${hoursToNext.toFixed(1)}h p/ próx. rank` : ' · rank máximo'), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2 flex-shrink-0"
+  }, /*#__PURE__*/React.createElement("button", {
+    onClick: () => onAddHours(course.id, 0.5),
+    className: "text-xs font-semibold px-2 py-1 rounded",
+    style: {
+      color: T.void,
+      background: arcana.color
+    }
+  }, "+30min"), canDelete && /*#__PURE__*/React.createElement("button", {
+    onClick: () => onDelete(course.id),
+    "aria-label": `Remover ${course.name}`,
+    style: {
+      color: T.mistDim
+    }
+  }, /*#__PURE__*/React.createElement(Trash2, {
+    size: 14
+  })))));
 }
 function AddCourseForm({
   suggestedArcana,
@@ -985,71 +961,66 @@ function AddCourseForm({
 }) {
   const [name, setName] = useState('');
   const [arcana, setArcana] = useState(suggestedArcana);
-  return /*#__PURE__*/_jsxDEV("div", {
+  return /*#__PURE__*/React.createElement("div", {
     className: "p-4",
     style: {
       background: T.panel,
       border: `1px dashed ${T.steel}`
+    }
+  }, /*#__PURE__*/React.createElement("input", {
+    value: name,
+    onChange: e => setName(e.target.value),
+    onKeyDown: e => {
+      if (e.key === 'Enter' && name.trim()) onAdd(name.trim(), arcana);
     },
-    children: [/*#__PURE__*/_jsxDEV("input", {
-      value: name,
-      onChange: e => setName(e.target.value),
-      onKeyDown: e => {
-        if (e.key === 'Enter' && name.trim()) onAdd(name.trim(), arcana);
-      },
-      placeholder: "Nome da disciplina...",
-      autoFocus: true,
-      className: "w-full text-sm px-3 py-2 rounded mb-3",
+    placeholder: "Nome da disciplina...",
+    autoFocus: true,
+    className: "w-full text-sm px-3 py-2 rounded mb-3",
+    style: {
+      background: T.void,
+      color: T.white,
+      border: `1px solid ${T.steel}`
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-wrap gap-2 mb-3"
+  }, Object.entries(ARCANA).map(([key, a]) => {
+    const Icon = a.icon;
+    const selected = arcana === key;
+    return /*#__PURE__*/React.createElement("button", {
+      key: key,
+      onClick: () => setArcana(key),
+      "aria-label": a.label,
+      title: a.label,
+      className: "w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0",
       style: {
-        background: T.void,
-        color: T.white,
-        border: `1px solid ${T.steel}`
+        border: `2px solid ${a.color}`,
+        background: selected ? a.color : 'transparent'
       }
-    }, void 0, false), /*#__PURE__*/_jsxDEV("div", {
-      className: "flex flex-wrap gap-2 mb-3",
-      children: Object.entries(ARCANA).map(([key, a]) => {
-        const Icon = a.icon;
-        const selected = arcana === key;
-        return /*#__PURE__*/_jsxDEV("button", {
-          onClick: () => setArcana(key),
-          "aria-label": a.label,
-          title: a.label,
-          className: "w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0",
-          style: {
-            border: `2px solid ${a.color}`,
-            background: selected ? a.color : 'transparent'
-          },
-          children: /*#__PURE__*/_jsxDEV(Icon, {
-            size: 16,
-            style: {
-              color: selected ? T.void : a.color
-            }
-          }, void 0, false)
-        }, key, false);
-      })
-    }, void 0, false), /*#__PURE__*/_jsxDEV("div", {
-      className: "flex gap-2",
-      children: [/*#__PURE__*/_jsxDEV("button", {
-        onClick: () => {
-          if (name.trim()) onAdd(name.trim(), arcana);
-        },
-        className: "flex-1 text-sm font-semibold py-2 rounded",
-        style: {
-          background: T.gold,
-          color: T.void
-        },
-        children: "Adicionar"
-      }, void 0, false), /*#__PURE__*/_jsxDEV("button", {
-        onClick: onCancel,
-        className: "px-4 text-sm rounded",
-        style: {
-          border: `1px solid ${T.steel}`,
-          color: T.mist
-        },
-        children: "Cancelar"
-      }, void 0, false)]
-    }, void 0, true)]
-  }, void 0, true);
+    }, /*#__PURE__*/React.createElement(Icon, {
+      size: 16,
+      style: {
+        color: selected ? T.void : a.color
+      }
+    }));
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "flex gap-2"
+  }, /*#__PURE__*/React.createElement("button", {
+    onClick: () => {
+      if (name.trim()) onAdd(name.trim(), arcana);
+    },
+    className: "flex-1 text-sm font-semibold py-2 rounded",
+    style: {
+      background: T.gold,
+      color: T.void
+    }
+  }, "Adicionar"), /*#__PURE__*/React.createElement("button", {
+    onClick: onCancel,
+    className: "px-4 text-sm rounded",
+    style: {
+      border: `1px solid ${T.steel}`,
+      color: T.mist
+    }
+  }, "Cancelar")));
 }
 function TimerPanel({
   mode,
@@ -1071,152 +1042,135 @@ function TimerPanel({
   const circumference = 2 * Math.PI * radius;
   const dashOffset = circumference * (1 - Math.min(1, Math.max(0, progressFrac)));
   const ringColor = mode === 'focus' ? T.gold : T.cyan;
-  return /*#__PURE__*/_jsxDEV("div", {
+  return /*#__PURE__*/React.createElement("div", {
     className: "p-5",
     style: {
       background: `linear-gradient(to bottom, ${T.midnight}, ${T.panel})`,
       border: `1px solid ${T.steel}`
-    },
-    children: [/*#__PURE__*/_jsxDEV("div", {
-      className: "flex items-center justify-between mb-1",
-      children: [/*#__PURE__*/_jsxDEV("div", {
-        className: "flex items-center gap-2 text-xs font-semibold uppercase",
-        style: {
-          color: T.gold,
-          letterSpacing: '0.18em'
-        },
-        children: [/*#__PURE__*/_jsxDEV(Clock, {
-          size: 14
-        }, void 0, false), " Tartarus"]
-      }, void 0, true), /*#__PURE__*/_jsxDEV("div", {
-        className: "text-xs uppercase",
-        style: {
-          color: T.mistDim
-        },
-        children: ["Andar ", totalFloors]
-      }, void 0, true)]
-    }, void 0, true), /*#__PURE__*/_jsxDEV("div", {
-      className: "text-xs mb-3",
-      style: {
-        color: T.mist
-      },
-      children: mode === 'focus' ? 'Sessão de foco' : 'Descanso'
-    }, void 0, false), /*#__PURE__*/_jsxDEV("div", {
-      className: "flex flex-col items-center",
-      children: [/*#__PURE__*/_jsxDEV("div", {
-        className: "relative",
-        style: {
-          width: 170,
-          height: 170
-        },
-        children: [/*#__PURE__*/_jsxDEV("svg", {
-          width: "170",
-          height: "170",
-          style: {
-            transform: 'rotate(-90deg)'
-          },
-          children: [/*#__PURE__*/_jsxDEV("circle", {
-            cx: "85",
-            cy: "85",
-            r: radius,
-            fill: "none",
-            stroke: T.steelSoft,
-            strokeWidth: "10"
-          }, void 0, false), /*#__PURE__*/_jsxDEV("circle", {
-            cx: "85",
-            cy: "85",
-            r: radius,
-            fill: "none",
-            stroke: ringColor,
-            strokeWidth: "10",
-            strokeDasharray: circumference,
-            strokeDashoffset: dashOffset,
-            strokeLinecap: "round",
-            style: {
-              transition: 'stroke-dashoffset 1s linear'
-            }
-          }, void 0, false)]
-        }, void 0, true), /*#__PURE__*/_jsxDEV("div", {
-          className: "absolute inset-0 flex flex-col items-center justify-center",
-          children: /*#__PURE__*/_jsxDEV("span", {
-            className: "text-3xl font-bold",
-            style: {
-              color: T.white,
-              fontFamily: FONT_MONO
-            },
-            children: formatTime(secondsLeft)
-          }, void 0, false)
-        }, void 0, false)]
-      }, void 0, true), floorToast && /*#__PURE__*/_jsxDEV("div", {
-        className: "mt-3 text-xs font-semibold px-3 py-1 rounded-full",
-        style: {
-          color: T.void,
-          background: T.gold
-        },
-        children: floorToast
-      }, void 0, false), /*#__PURE__*/_jsxDEV("div", {
-        className: "flex items-center gap-3 mt-4",
-        children: [/*#__PURE__*/_jsxDEV("button", {
-          onClick: onReset,
-          "aria-label": "Reiniciar sessão",
-          className: "w-10 h-10 rounded-full flex items-center justify-center",
-          style: {
-            border: `1px solid ${T.steel}`,
-            color: T.mist
-          },
-          children: /*#__PURE__*/_jsxDEV(RotateCcw, {
-            size: 16
-          }, void 0, false)
-        }, void 0, false), /*#__PURE__*/_jsxDEV("button", {
-          onClick: onToggleRunning,
-          "aria-label": isRunning ? 'Pausar' : 'Iniciar',
-          className: "w-14 h-14 rounded-full flex items-center justify-center",
-          style: {
-            background: T.gold,
-            color: T.void
-          },
-          children: isRunning ? /*#__PURE__*/_jsxDEV(Pause, {
-            size: 22
-          }, void 0, false) : /*#__PURE__*/_jsxDEV(Play, {
-            size: 22,
-            style: {
-              marginLeft: 2
-            }
-          }, void 0, false)
-        }, void 0, false), /*#__PURE__*/_jsxDEV("div", {
-          className: "w-10 h-10"
-        }, void 0, false)]
-      }, void 0, true), /*#__PURE__*/_jsxDEV("div", {
-        className: "w-full mt-4 space-y-2",
-        children: [mode === 'focus' && /*#__PURE__*/_jsxDEV("select", {
-          value: selectedCourseId,
-          onChange: e => onSelectCourse(e.target.value),
-          className: "w-full text-sm px-3 py-2 rounded",
-          style: {
-            background: T.void,
-            color: T.white,
-            border: `1px solid ${T.steel}`
-          },
-          children: courses.map(c => /*#__PURE__*/_jsxDEV("option", {
-            value: c.id,
-            children: c.name
-          }, c.id, false))
-        }, void 0, false), /*#__PURE__*/_jsxDEV("div", {
-          className: "flex gap-2",
-          children: [25, 45, 50].map(d => /*#__PURE__*/_jsxDEV("button", {
-            onClick: () => onChangeDuration(d),
-            className: "flex-1 text-xs font-semibold py-1.5 rounded",
-            style: {
-              background: durationMin === d ? T.gold : 'transparent',
-              color: durationMin === d ? T.void : T.mist,
-              border: `1px solid ${durationMin === d ? T.gold : T.steel}`
-            },
-            children: [d, "min"]
-          }, d, true))
-        }, void 0, false)]
-      }, void 0, true)]
-    }, void 0, true)]
-  }, void 0, true);
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center justify-between mb-1"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2 text-xs font-semibold uppercase",
+    style: {
+      color: T.gold,
+      letterSpacing: '0.18em'
+    }
+  }, /*#__PURE__*/React.createElement(Clock, {
+    size: 14
+  }), " Tartarus"), /*#__PURE__*/React.createElement("div", {
+    className: "text-xs uppercase",
+    style: {
+      color: T.mistDim
+    }
+  }, "Andar ", totalFloors)), /*#__PURE__*/React.createElement("div", {
+    className: "text-xs mb-3",
+    style: {
+      color: T.mist
+    }
+  }, mode === 'focus' ? 'Sessão de foco' : 'Descanso'), /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-col items-center"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "relative",
+    style: {
+      width: 170,
+      height: 170
+    }
+  }, /*#__PURE__*/React.createElement("svg", {
+    width: "170",
+    height: "170",
+    style: {
+      transform: 'rotate(-90deg)'
+    }
+  }, /*#__PURE__*/React.createElement("circle", {
+    cx: "85",
+    cy: "85",
+    r: radius,
+    fill: "none",
+    stroke: T.steelSoft,
+    strokeWidth: "10"
+  }), /*#__PURE__*/React.createElement("circle", {
+    cx: "85",
+    cy: "85",
+    r: radius,
+    fill: "none",
+    stroke: ringColor,
+    strokeWidth: "10",
+    strokeDasharray: circumference,
+    strokeDashoffset: dashOffset,
+    strokeLinecap: "round",
+    style: {
+      transition: 'stroke-dashoffset 1s linear'
+    }
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "absolute inset-0 flex flex-col items-center justify-center"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "text-3xl font-bold",
+    style: {
+      color: T.white,
+      fontFamily: FONT_MONO
+    }
+  }, formatTime(secondsLeft)))), floorToast && /*#__PURE__*/React.createElement("div", {
+    className: "mt-3 text-xs font-semibold px-3 py-1 rounded-full",
+    style: {
+      color: T.void,
+      background: T.gold
+    }
+  }, floorToast), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-3 mt-4"
+  }, /*#__PURE__*/React.createElement("button", {
+    onClick: onReset,
+    "aria-label": "Reiniciar sessão",
+    className: "w-10 h-10 rounded-full flex items-center justify-center",
+    style: {
+      border: `1px solid ${T.steel}`,
+      color: T.mist
+    }
+  }, /*#__PURE__*/React.createElement(RotateCcw, {
+    size: 16
+  })), /*#__PURE__*/React.createElement("button", {
+    onClick: onToggleRunning,
+    "aria-label": isRunning ? 'Pausar' : 'Iniciar',
+    className: "w-14 h-14 rounded-full flex items-center justify-center",
+    style: {
+      background: T.gold,
+      color: T.void
+    }
+  }, isRunning ? /*#__PURE__*/React.createElement(Pause, {
+    size: 22
+  }) : /*#__PURE__*/React.createElement(Play, {
+    size: 22,
+    style: {
+      marginLeft: 2
+    }
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "w-10 h-10"
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "w-full mt-4 space-y-2"
+  }, mode === 'focus' && /*#__PURE__*/React.createElement("select", {
+    value: selectedCourseId,
+    onChange: e => onSelectCourse(e.target.value),
+    className: "w-full text-sm px-3 py-2 rounded",
+    style: {
+      background: T.void,
+      color: T.white,
+      border: `1px solid ${T.steel}`
+    }
+  }, courses.map(c => /*#__PURE__*/React.createElement("option", {
+    key: c.id,
+    value: c.id
+  }, c.name))), /*#__PURE__*/React.createElement("div", {
+    className: "flex gap-2"
+  }, [25, 45, 50].map(d => /*#__PURE__*/React.createElement("button", {
+    key: d,
+    onClick: () => onChangeDuration(d),
+    className: "flex-1 text-xs font-semibold py-1.5 rounded",
+    style: {
+      background: durationMin === d ? T.gold : 'transparent',
+      color: durationMin === d ? T.void : T.mist,
+      border: `1px solid ${durationMin === d ? T.gold : T.steel}`
+    }
+  }, d, "min"))))));
 }
 function TaskBoard({
   tasks,
@@ -1231,183 +1185,165 @@ function TaskBoard({
   onToggle,
   onDelete
 }) {
-  return /*#__PURE__*/_jsxDEV("div", {
+  return /*#__PURE__*/React.createElement("div", {
     className: "p-5",
     style: {
       background: `linear-gradient(to bottom, ${T.midnight}, ${T.panel})`,
       border: `1px solid ${T.steel}`
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2 text-xs font-semibold uppercase mb-3",
+    style: {
+      color: T.gold,
+      letterSpacing: '0.18em'
+    }
+  }, /*#__PURE__*/React.createElement(BookOpen, {
+    size: 14
+  }), " Quadro de Solicitações"), /*#__PURE__*/React.createElement("div", {
+    className: "flex gap-2 mb-2"
+  }, /*#__PURE__*/React.createElement("input", {
+    value: newTitle,
+    onChange: e => setNewTitle(e.target.value),
+    onKeyDown: e => {
+      if (e.key === 'Enter') onAdd();
     },
-    children: [/*#__PURE__*/_jsxDEV("div", {
-      className: "flex items-center gap-2 text-xs font-semibold uppercase mb-3",
+    placeholder: "Nova solicitação...",
+    className: "flex-1 text-sm px-3 py-2 rounded min-w-0",
+    style: {
+      background: T.void,
+      color: T.white,
+      border: `1px solid ${T.steel}`
+    }
+  }), /*#__PURE__*/React.createElement("button", {
+    onClick: onAdd,
+    "aria-label": "Adicionar solicitação",
+    className: "px-3 rounded flex-shrink-0",
+    style: {
+      background: T.gold,
+      color: T.void
+    }
+  }, /*#__PURE__*/React.createElement(Plus, {
+    size: 18
+  }))), /*#__PURE__*/React.createElement("div", {
+    className: "flex gap-2 mb-3 flex-wrap"
+  }, /*#__PURE__*/React.createElement("select", {
+    value: newCourse,
+    onChange: e => setNewCourse(e.target.value),
+    className: "text-xs px-2 py-1.5 rounded",
+    style: {
+      background: T.void,
+      color: T.mist,
+      border: `1px solid ${T.steel}`
+    }
+  }, /*#__PURE__*/React.createElement("option", {
+    value: ""
+  }, "Geral"), courses.map(c => /*#__PURE__*/React.createElement("option", {
+    key: c.id,
+    value: c.id
+  }, c.name))), ['baixa', 'media', 'alta'].map(p => /*#__PURE__*/React.createElement("button", {
+    key: p,
+    onClick: () => setNewPriority(p),
+    className: "text-xs px-2.5 py-1.5 rounded capitalize",
+    style: {
+      background: newPriority === p ? priorityColor(p) : 'transparent',
+      color: newPriority === p ? T.void : T.mist,
+      border: `1px solid ${priorityColor(p)}`
+    }
+  }, p))), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-2 overflow-y-auto",
+    style: {
+      maxHeight: 260
+    }
+  }, tasks.length === 0 && /*#__PURE__*/React.createElement("p", {
+    className: "text-sm italic",
+    style: {
+      color: T.mistDim
+    }
+  }, "Nenhuma solicitação registrada. Adicione a primeira acima."), tasks.map(task => {
+    const course = courses.find(c => c.id === task.courseId);
+    return /*#__PURE__*/React.createElement("div", {
+      key: task.id,
+      className: "flex items-center gap-2 p-2 rounded",
       style: {
-        color: T.gold,
-        letterSpacing: '0.18em'
-      },
-      children: [/*#__PURE__*/_jsxDEV(BookOpen, {
-        size: 14
-      }, void 0, false), " Quadro de Solicitações"]
-    }, void 0, true), /*#__PURE__*/_jsxDEV("div", {
-      className: "flex gap-2 mb-2",
-      children: [/*#__PURE__*/_jsxDEV("input", {
-        value: newTitle,
-        onChange: e => setNewTitle(e.target.value),
-        onKeyDown: e => {
-          if (e.key === 'Enter') onAdd();
-        },
-        placeholder: "Nova solicitação...",
-        className: "flex-1 text-sm px-3 py-2 rounded min-w-0",
-        style: {
-          background: T.void,
-          color: T.white,
-          border: `1px solid ${T.steel}`
-        }
-      }, void 0, false), /*#__PURE__*/_jsxDEV("button", {
-        onClick: onAdd,
-        "aria-label": "Adicionar solicitação",
-        className: "px-3 rounded flex-shrink-0",
-        style: {
-          background: T.gold,
-          color: T.void
-        },
-        children: /*#__PURE__*/_jsxDEV(Plus, {
-          size: 18
-        }, void 0, false)
-      }, void 0, false)]
-    }, void 0, true), /*#__PURE__*/_jsxDEV("div", {
-      className: "flex gap-2 mb-3 flex-wrap",
-      children: [/*#__PURE__*/_jsxDEV("select", {
-        value: newCourse,
-        onChange: e => setNewCourse(e.target.value),
-        className: "text-xs px-2 py-1.5 rounded",
-        style: {
-          background: T.void,
-          color: T.mist,
-          border: `1px solid ${T.steel}`
-        },
-        children: [/*#__PURE__*/_jsxDEV("option", {
-          value: "",
-          children: "Geral"
-        }, void 0, false), courses.map(c => /*#__PURE__*/_jsxDEV("option", {
-          value: c.id,
-          children: c.name
-        }, c.id, false))]
-      }, void 0, true), ['baixa', 'media', 'alta'].map(p => /*#__PURE__*/_jsxDEV("button", {
-        onClick: () => setNewPriority(p),
-        className: "text-xs px-2.5 py-1.5 rounded capitalize",
-        style: {
-          background: newPriority === p ? priorityColor(p) : 'transparent',
-          color: newPriority === p ? T.void : T.mist,
-          border: `1px solid ${priorityColor(p)}`
-        },
-        children: p
-      }, p, false))]
-    }, void 0, true), /*#__PURE__*/_jsxDEV("div", {
-      className: "space-y-2 overflow-y-auto",
+        background: T.void,
+        borderLeft: `3px solid ${task.done ? T.steel : priorityColor(task.priority)}`,
+        opacity: task.done ? 0.55 : 1
+      }
+    }, /*#__PURE__*/React.createElement("button", {
+      onClick: () => onToggle(task.id),
+      "aria-label": task.done ? 'Marcar como pendente' : 'Marcar como concluída',
+      className: "flex-shrink-0"
+    }, task.done ? /*#__PURE__*/React.createElement(CheckCircle2, {
+      size: 16,
       style: {
-        maxHeight: 260
-      },
-      children: [tasks.length === 0 && /*#__PURE__*/_jsxDEV("p", {
-        className: "text-sm italic",
-        style: {
-          color: T.mistDim
-        },
-        children: "Nenhuma solicitação registrada. Adicione a primeira acima."
-      }, void 0, false), tasks.map(task => {
-        const course = courses.find(c => c.id === task.courseId);
-        return /*#__PURE__*/_jsxDEV("div", {
-          className: "flex items-center gap-2 p-2 rounded",
-          style: {
-            background: T.void,
-            borderLeft: `3px solid ${task.done ? T.steel : priorityColor(task.priority)}`,
-            opacity: task.done ? 0.55 : 1
-          },
-          children: [/*#__PURE__*/_jsxDEV("button", {
-            onClick: () => onToggle(task.id),
-            "aria-label": task.done ? 'Marcar como pendente' : 'Marcar como concluída',
-            className: "flex-shrink-0",
-            children: task.done ? /*#__PURE__*/_jsxDEV(CheckCircle2, {
-              size: 16,
-              style: {
-                color: T.cyan
-              }
-            }, void 0, false) : /*#__PURE__*/_jsxDEV(Circle, {
-              size: 16,
-              style: {
-                color: T.mistDim
-              }
-            }, void 0, false)
-          }, void 0, false), /*#__PURE__*/_jsxDEV("span", {
-            className: "flex-1 text-sm min-w-0 truncate",
-            style: {
-              color: task.done ? T.mistDim : T.white,
-              textDecoration: task.done ? 'line-through' : 'none'
-            },
-            children: task.title
-          }, void 0, false), course && /*#__PURE__*/_jsxDEV("span", {
-            className: "text-xs px-1.5 py-0.5 rounded flex-shrink-0",
-            style: {
-              color: ARCANA[course.arcana].color,
-              border: `1px solid ${ARCANA[course.arcana].color}`
-            },
-            children: course.name.split(' ')[0]
-          }, void 0, false), /*#__PURE__*/_jsxDEV("button", {
-            onClick: () => onDelete(task.id),
-            "aria-label": "Excluir solicitação",
-            className: "flex-shrink-0",
-            style: {
-              color: T.mistDim
-            },
-            children: /*#__PURE__*/_jsxDEV(Trash2, {
-              size: 14
-            }, void 0, false)
-          }, void 0, false)]
-        }, task.id, true);
-      })]
-    }, void 0, true)]
-  }, void 0, true);
+        color: T.cyan
+      }
+    }) : /*#__PURE__*/React.createElement(Circle, {
+      size: 16,
+      style: {
+        color: T.mistDim
+      }
+    })), /*#__PURE__*/React.createElement("span", {
+      className: "flex-1 text-sm min-w-0 truncate",
+      style: {
+        color: task.done ? T.mistDim : T.white,
+        textDecoration: task.done ? 'line-through' : 'none'
+      }
+    }, task.title), course && /*#__PURE__*/React.createElement("span", {
+      className: "text-xs px-1.5 py-0.5 rounded flex-shrink-0",
+      style: {
+        color: ARCANA[course.arcana].color,
+        border: `1px solid ${ARCANA[course.arcana].color}`
+      }
+    }, course.name.split(' ')[0]), /*#__PURE__*/React.createElement("button", {
+      onClick: () => onDelete(task.id),
+      "aria-label": "Excluir solicitação",
+      className: "flex-shrink-0",
+      style: {
+        color: T.mistDim
+      }
+    }, /*#__PURE__*/React.createElement(Trash2, {
+      size: 14
+    })));
+  })));
 }
 function PartyPanel() {
   const members = ['Pedro', 'Daniel', 'Jéssica'];
-  return /*#__PURE__*/_jsxDEV("div", {
+  return /*#__PURE__*/React.createElement("div", {
     className: "p-5",
     style: {
       background: `linear-gradient(to bottom, ${T.midnight}, ${T.panel})`,
       border: `1px solid ${T.steel}`
-    },
-    children: [/*#__PURE__*/_jsxDEV("div", {
-      className: "flex items-center gap-2 text-xs font-semibold uppercase mb-3",
-      style: {
-        color: T.gold,
-        letterSpacing: '0.18em'
-      },
-      children: [/*#__PURE__*/_jsxDEV(Users, {
-        size: 14
-      }, void 0, false), " Grupo de Estudo"]
-    }, void 0, true), /*#__PURE__*/_jsxDEV("div", {
-      className: "flex gap-3 flex-wrap",
-      children: members.map(name => /*#__PURE__*/_jsxDEV("div", {
-        className: "flex items-center gap-2 pl-1 pr-3 py-1 rounded-full",
-        style: {
-          background: T.void,
-          border: `1px solid ${T.steel}`
-        },
-        children: [/*#__PURE__*/_jsxDEV("div", {
-          className: "w-7 h-7 rounded-full flex items-center justify-center text-xs font-bold flex-shrink-0",
-          style: {
-            background: T.steel,
-            color: T.white
-          },
-          children: name[0]
-        }, void 0, false), /*#__PURE__*/_jsxDEV("span", {
-          className: "text-sm",
-          style: {
-            color: T.mist
-          },
-          children: name
-        }, void 0, false)]
-      }, name, true))
-    }, void 0, false)]
-  }, void 0, true);
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2 text-xs font-semibold uppercase mb-3",
+    style: {
+      color: T.gold,
+      letterSpacing: '0.18em'
+    }
+  }, /*#__PURE__*/React.createElement(Users, {
+    size: 14
+  }), " Grupo de Estudo"), /*#__PURE__*/React.createElement("div", {
+    className: "flex gap-3 flex-wrap"
+  }, members.map(name => /*#__PURE__*/React.createElement("div", {
+    key: name,
+    className: "flex items-center gap-2 pl-1 pr-3 py-1 rounded-full",
+    style: {
+      background: T.void,
+      border: `1px solid ${T.steel}`
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "w-7 h-7 rounded-full flex items-center justify-center text-xs font-bold flex-shrink-0",
+    style: {
+      background: T.steel,
+      color: T.white
+    }
+  }, name[0]), /*#__PURE__*/React.createElement("span", {
+    className: "text-sm",
+    style: {
+      color: T.mist
+    }
+  }, name)))));
 }
 function CalendarPanel({
   year,
@@ -1439,332 +1375,300 @@ function CalendarPanel({
   const selectedDateObj = parseDateKey(selectedDate);
   const selectedLabel = `${WEEKDAYS[selectedDateObj.getDay()]}, ${selectedDateObj.getDate()} de ${MONTHS_FULL[selectedDateObj.getMonth()]}`;
   const nextProva = events.filter(ev => ev.type === 'prova' && ev.date >= todayKey).sort((a, b) => a.date.localeCompare(b.date))[0] || null;
-  return /*#__PURE__*/_jsxDEV("div", {
+  return /*#__PURE__*/React.createElement("div", {
     className: "p-5",
     style: {
       background: `linear-gradient(to bottom, ${T.midnight}, ${T.panel})`,
       border: `1px solid ${T.steel}`
-    },
-    children: [/*#__PURE__*/_jsxDEV("div", {
-      className: "flex items-center justify-between mb-3",
-      children: [/*#__PURE__*/_jsxDEV("div", {
-        className: "flex items-center gap-2 text-xs font-semibold uppercase",
-        style: {
-          color: T.gold,
-          letterSpacing: '0.18em'
-        },
-        children: [/*#__PURE__*/_jsxDEV(CalendarDays, {
-          size: 14
-        }, void 0, false), " Calendário"]
-      }, void 0, true), /*#__PURE__*/_jsxDEV("button", {
-        onClick: onGoToday,
-        className: "text-xs px-2 py-1 rounded",
-        style: {
-          color: T.mist,
-          border: `1px solid ${T.steel}`
-        },
-        children: "Hoje"
-      }, void 0, false)]
-    }, void 0, true), nextProva && /*#__PURE__*/_jsxDEV("div", {
-      className: "flex items-center gap-2 mb-3 p-2 rounded",
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center justify-between mb-3"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2 text-xs font-semibold uppercase",
+    style: {
+      color: T.gold,
+      letterSpacing: '0.18em'
+    }
+  }, /*#__PURE__*/React.createElement(CalendarDays, {
+    size: 14
+  }), " Calendário"), /*#__PURE__*/React.createElement("button", {
+    onClick: onGoToday,
+    className: "text-xs px-2 py-1 rounded",
+    style: {
+      color: T.mist,
+      border: `1px solid ${T.steel}`
+    }
+  }, "Hoje")), nextProva && /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2 mb-3 p-2 rounded",
+    style: {
+      background: `${T.crimson}22`,
+      border: `1px solid ${T.crimson}`
+    }
+  }, /*#__PURE__*/React.createElement(TriangleAlert, {
+    size: 14,
+    style: {
+      color: T.crimson
+    }
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs flex-1 min-w-0 truncate",
+    style: {
+      color: T.white
+    }
+  }, /*#__PURE__*/React.createElement("strong", null, "Próxima prova:"), " ", nextProva.title), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs font-bold px-2 py-0.5 rounded-full flex-shrink-0",
+    style: {
+      background: countdownColor(daysUntil(nextProva.date, todayKey)),
+      color: T.void
+    }
+  }, countdownLabel(daysUntil(nextProva.date, todayKey)))), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center justify-between mb-3"
+  }, /*#__PURE__*/React.createElement("button", {
+    onClick: onPrevMonth,
+    "aria-label": "Mês anterior",
+    style: {
+      color: T.mist
+    }
+  }, /*#__PURE__*/React.createElement(ChevronLeft, {
+    size: 18
+  })), /*#__PURE__*/React.createElement("span", {
+    className: "text-sm sm:text-base font-bold",
+    style: {
+      color: T.white,
+      fontFamily: FONT_DISPLAY,
+      letterSpacing: '0.05em'
+    }
+  }, MONTHS_FULL[month].toUpperCase(), " · ", year), /*#__PURE__*/React.createElement("button", {
+    onClick: onNextMonth,
+    "aria-label": "Próximo mês",
+    style: {
+      color: T.mist
+    }
+  }, /*#__PURE__*/React.createElement(ChevronRight, {
+    size: 18
+  }))), /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-7 gap-1 mb-1"
+  }, ['D', 'S', 'T', 'Q', 'Q', 'S', 'S'].map((d, i) => /*#__PURE__*/React.createElement("div", {
+    key: i,
+    className: "text-center text-xs",
+    style: {
+      color: T.mistDim
+    }
+  }, d))), weeks.map((week, wi) => /*#__PURE__*/React.createElement("div", {
+    key: wi,
+    className: "grid grid-cols-7 gap-1 mb-1"
+  }, week.map((day, di) => {
+    if (day === null) return /*#__PURE__*/React.createElement("div", {
+      key: di,
       style: {
-        background: `${T.crimson}22`,
-        border: `1px solid ${T.crimson}`
-      },
-      children: [/*#__PURE__*/_jsxDEV(TriangleAlert, {
-        size: 14,
+        aspectRatio: '1'
+      }
+    });
+    const dateKey = `${year}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+    const isToday = dateKey === todayKey;
+    const isSelected = dateKey === selectedDate;
+    const dayEvents = eventsByDate[dateKey] || [];
+    const hasProva = dayEvents.some(ev => ev.type === 'prova');
+    const otherEvents = dayEvents.filter(ev => ev.type !== 'prova');
+    return /*#__PURE__*/React.createElement("button", {
+      key: di,
+      onClick: () => onSelectDate(dateKey),
+      className: "relative flex flex-col items-center justify-center rounded",
+      style: {
+        aspectRatio: '1',
+        background: isSelected ? T.void : 'transparent',
+        border: isSelected ? `1.5px solid ${T.gold}` : '1.5px solid transparent'
+      }
+    }, hasProva && /*#__PURE__*/React.createElement("div", {
+      className: "absolute top-0 right-0",
+      style: {
+        width: 0,
+        height: 0,
+        borderTop: `9px solid ${T.crimson}`,
+        borderLeft: '9px solid transparent'
+      }
+    }), /*#__PURE__*/React.createElement("span", {
+      className: "text-xs sm:text-sm",
+      style: {
+        color: isToday ? T.gold : T.white,
+        fontWeight: isToday ? 700 : 400
+      }
+    }, day), otherEvents.length > 0 && /*#__PURE__*/React.createElement("div", {
+      className: "flex gap-0.5 mt-0.5"
+    }, otherEvents.slice(0, 3).map(ev => /*#__PURE__*/React.createElement("span", {
+      key: ev.id,
+      className: "block rounded-full",
+      style: {
+        width: 4,
+        height: 4,
+        background: eventColor(ev, courses)
+      }
+    }))));
+  }))), /*#__PURE__*/React.createElement("div", {
+    className: "mt-4 pt-4",
+    style: {
+      borderTop: `1px solid ${T.steel}`
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "text-sm font-semibold mb-2",
+    style: {
+      color: T.white
+    }
+  }, selectedLabel), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-1.5 mb-3"
+  }, selectedDayEvents.length === 0 && /*#__PURE__*/React.createElement("p", {
+    className: "text-xs italic",
+    style: {
+      color: T.mistDim
+    }
+  }, "Nenhum evento neste dia."), selectedDayEvents.map(ev => {
+    if (ev.type === 'prova') {
+      const course = courses.find(c => c.id === ev.courseId);
+      const CourseIcon = course ? ARCANA[course.arcana].icon : null;
+      const days = daysUntil(ev.date, todayKey);
+      return /*#__PURE__*/React.createElement("div", {
+        key: ev.id,
+        className: "relative p-3 rounded",
+        style: {
+          background: `linear-gradient(to right, ${T.crimson}26, ${T.void})`,
+          border: `1px solid ${T.crimson}`,
+          clipPath: 'polygon(0 0, 100% 0, 100% 100%, 10px 100%, 0 calc(100% - 10px))',
+          opacity: days < 0 ? 0.6 : 1
+        }
+      }, /*#__PURE__*/React.createElement("div", {
+        className: "absolute top-0 right-0",
+        style: {
+          width: 0,
+          height: 0,
+          borderTop: `18px solid ${T.crimson}`,
+          borderLeft: '18px solid transparent',
+          opacity: 0.9
+        }
+      }), /*#__PURE__*/React.createElement("div", {
+        className: "flex items-center gap-1.5 mb-1"
+      }, /*#__PURE__*/React.createElement(TriangleAlert, {
+        size: 13,
         style: {
           color: T.crimson
         }
-      }, void 0, false), /*#__PURE__*/_jsxDEV("span", {
-        className: "text-xs flex-1 min-w-0 truncate",
+      }), /*#__PURE__*/React.createElement("span", {
+        className: "text-xs font-bold uppercase",
+        style: {
+          color: T.crimson,
+          letterSpacing: '0.15em'
+        }
+      }, "Prova"), /*#__PURE__*/React.createElement("span", {
+        className: "ml-auto text-xs font-bold px-2 py-0.5 rounded-full flex-shrink-0",
+        style: {
+          background: countdownColor(days),
+          color: T.void
+        }
+      }, countdownLabel(days))), /*#__PURE__*/React.createElement("div", {
+        className: "text-sm font-semibold pr-5",
         style: {
           color: T.white
-        },
-        children: [/*#__PURE__*/_jsxDEV("strong", {
-          children: "Próxima prova:"
-        }, void 0, false), " ", nextProva.title]
-      }, void 0, true), /*#__PURE__*/_jsxDEV("span", {
-        className: "text-xs font-bold px-2 py-0.5 rounded-full flex-shrink-0",
+        }
+      }, ev.title), course && /*#__PURE__*/React.createElement("div", {
+        className: "flex items-center gap-1.5 mt-1"
+      }, /*#__PURE__*/React.createElement(CourseIcon, {
+        size: 12,
         style: {
-          background: countdownColor(daysUntil(nextProva.date, todayKey)),
-          color: T.void
-        },
-        children: countdownLabel(daysUntil(nextProva.date, todayKey))
-      }, void 0, false)]
-    }, void 0, true), /*#__PURE__*/_jsxDEV("div", {
-      className: "flex items-center justify-between mb-3",
-      children: [/*#__PURE__*/_jsxDEV("button", {
-        onClick: onPrevMonth,
-        "aria-label": "Mês anterior",
+          color: ARCANA[course.arcana].color
+        }
+      }), /*#__PURE__*/React.createElement("span", {
+        className: "text-xs",
         style: {
-          color: T.mist
-        },
-        children: /*#__PURE__*/_jsxDEV(ChevronLeft, {
-          size: 18
-        }, void 0, false)
-      }, void 0, false), /*#__PURE__*/_jsxDEV("span", {
-        className: "text-sm sm:text-base font-bold",
-        style: {
-          color: T.white,
-          fontFamily: FONT_DISPLAY,
-          letterSpacing: '0.05em'
-        },
-        children: [MONTHS_FULL[month].toUpperCase(), " · ", year]
-      }, void 0, true), /*#__PURE__*/_jsxDEV("button", {
-        onClick: onNextMonth,
-        "aria-label": "Próximo mês",
-        style: {
-          color: T.mist
-        },
-        children: /*#__PURE__*/_jsxDEV(ChevronRight, {
-          size: 18
-        }, void 0, false)
-      }, void 0, false)]
-    }, void 0, true), /*#__PURE__*/_jsxDEV("div", {
-      className: "grid grid-cols-7 gap-1 mb-1",
-      children: ['D', 'S', 'T', 'Q', 'Q', 'S', 'S'].map((d, i) => /*#__PURE__*/_jsxDEV("div", {
-        className: "text-center text-xs",
+          color: ARCANA[course.arcana].color
+        }
+      }, course.name)), /*#__PURE__*/React.createElement("button", {
+        onClick: () => onDeleteEvent(ev.id),
+        "aria-label": "Excluir evento",
+        className: "absolute bottom-2 right-2",
         style: {
           color: T.mistDim
-        },
-        children: d
-      }, i, false))
-    }, void 0, false), weeks.map((week, wi) => /*#__PURE__*/_jsxDEV("div", {
-      className: "grid grid-cols-7 gap-1 mb-1",
-      children: week.map((day, di) => {
-        if (day === null) return /*#__PURE__*/_jsxDEV("div", {
-          style: {
-            aspectRatio: '1'
-          }
-        }, di, false);
-        const dateKey = `${year}-${String(month + 1).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
-        const isToday = dateKey === todayKey;
-        const isSelected = dateKey === selectedDate;
-        const dayEvents = eventsByDate[dateKey] || [];
-        const hasProva = dayEvents.some(ev => ev.type === 'prova');
-        const otherEvents = dayEvents.filter(ev => ev.type !== 'prova');
-        return /*#__PURE__*/_jsxDEV("button", {
-          onClick: () => onSelectDate(dateKey),
-          className: "relative flex flex-col items-center justify-center rounded",
-          style: {
-            aspectRatio: '1',
-            background: isSelected ? T.void : 'transparent',
-            border: isSelected ? `1.5px solid ${T.gold}` : '1.5px solid transparent'
-          },
-          children: [hasProva && /*#__PURE__*/_jsxDEV("div", {
-            className: "absolute top-0 right-0",
-            style: {
-              width: 0,
-              height: 0,
-              borderTop: `9px solid ${T.crimson}`,
-              borderLeft: '9px solid transparent'
-            }
-          }, void 0, false), /*#__PURE__*/_jsxDEV("span", {
-            className: "text-xs sm:text-sm",
-            style: {
-              color: isToday ? T.gold : T.white,
-              fontWeight: isToday ? 700 : 400
-            },
-            children: day
-          }, void 0, false), otherEvents.length > 0 && /*#__PURE__*/_jsxDEV("div", {
-            className: "flex gap-0.5 mt-0.5",
-            children: otherEvents.slice(0, 3).map(ev => /*#__PURE__*/_jsxDEV("span", {
-              className: "block rounded-full",
-              style: {
-                width: 4,
-                height: 4,
-                background: eventColor(ev, courses)
-              }
-            }, ev.id, false))
-          }, void 0, false)]
-        }, di, true);
-      })
-    }, wi, false)), /*#__PURE__*/_jsxDEV("div", {
-      className: "mt-4 pt-4",
-      style: {
-        borderTop: `1px solid ${T.steel}`
-      },
-      children: [/*#__PURE__*/_jsxDEV("div", {
-        className: "text-sm font-semibold mb-2",
-        style: {
-          color: T.white
-        },
-        children: selectedLabel
-      }, void 0, false), /*#__PURE__*/_jsxDEV("div", {
-        className: "space-y-1.5 mb-3",
-        children: [selectedDayEvents.length === 0 && /*#__PURE__*/_jsxDEV("p", {
-          className: "text-xs italic",
-          style: {
-            color: T.mistDim
-          },
-          children: "Nenhum evento neste dia."
-        }, void 0, false), selectedDayEvents.map(ev => {
-          if (ev.type === 'prova') {
-            const course = courses.find(c => c.id === ev.courseId);
-            const CourseIcon = course ? ARCANA[course.arcana].icon : null;
-            const days = daysUntil(ev.date, todayKey);
-            return /*#__PURE__*/_jsxDEV("div", {
-              className: "relative p-3 rounded",
-              style: {
-                background: `linear-gradient(to right, ${T.crimson}26, ${T.void})`,
-                border: `1px solid ${T.crimson}`,
-                clipPath: 'polygon(0 0, 100% 0, 100% 100%, 10px 100%, 0 calc(100% - 10px))',
-                opacity: days < 0 ? 0.6 : 1
-              },
-              children: [/*#__PURE__*/_jsxDEV("div", {
-                className: "absolute top-0 right-0",
-                style: {
-                  width: 0,
-                  height: 0,
-                  borderTop: `18px solid ${T.crimson}`,
-                  borderLeft: '18px solid transparent',
-                  opacity: 0.9
-                }
-              }, void 0, false), /*#__PURE__*/_jsxDEV("div", {
-                className: "flex items-center gap-1.5 mb-1",
-                children: [/*#__PURE__*/_jsxDEV(TriangleAlert, {
-                  size: 13,
-                  style: {
-                    color: T.crimson
-                  }
-                }, void 0, false), /*#__PURE__*/_jsxDEV("span", {
-                  className: "text-xs font-bold uppercase",
-                  style: {
-                    color: T.crimson,
-                    letterSpacing: '0.15em'
-                  },
-                  children: "Prova"
-                }, void 0, false), /*#__PURE__*/_jsxDEV("span", {
-                  className: "ml-auto text-xs font-bold px-2 py-0.5 rounded-full flex-shrink-0",
-                  style: {
-                    background: countdownColor(days),
-                    color: T.void
-                  },
-                  children: countdownLabel(days)
-                }, void 0, false)]
-              }, void 0, true), /*#__PURE__*/_jsxDEV("div", {
-                className: "text-sm font-semibold pr-5",
-                style: {
-                  color: T.white
-                },
-                children: ev.title
-              }, void 0, false), course && /*#__PURE__*/_jsxDEV("div", {
-                className: "flex items-center gap-1.5 mt-1",
-                children: [/*#__PURE__*/_jsxDEV(CourseIcon, {
-                  size: 12,
-                  style: {
-                    color: ARCANA[course.arcana].color
-                  }
-                }, void 0, false), /*#__PURE__*/_jsxDEV("span", {
-                  className: "text-xs",
-                  style: {
-                    color: ARCANA[course.arcana].color
-                  },
-                  children: course.name
-                }, void 0, false)]
-              }, void 0, true), /*#__PURE__*/_jsxDEV("button", {
-                onClick: () => onDeleteEvent(ev.id),
-                "aria-label": "Excluir evento",
-                className: "absolute bottom-2 right-2",
-                style: {
-                  color: T.mistDim
-                },
-                children: /*#__PURE__*/_jsxDEV(Trash2, {
-                  size: 13
-                }, void 0, false)
-              }, void 0, false)]
-            }, ev.id, true);
-          }
-          return /*#__PURE__*/_jsxDEV("div", {
-            className: "flex items-center gap-2 text-xs p-1.5 rounded",
-            style: {
-              background: T.void
-            },
-            children: [/*#__PURE__*/_jsxDEV("span", {
-              className: "block rounded-full flex-shrink-0",
-              style: {
-                width: 6,
-                height: 6,
-                background: eventColor(ev, courses)
-              }
-            }, void 0, false), /*#__PURE__*/_jsxDEV("span", {
-              className: "flex-1 min-w-0 truncate",
-              style: {
-                color: T.white
-              },
-              children: ev.title
-            }, void 0, false), /*#__PURE__*/_jsxDEV("span", {
-              className: "flex-shrink-0",
-              style: {
-                color: T.mistDim
-              },
-              children: EVENT_TYPE_LABELS[ev.type]
-            }, void 0, false), /*#__PURE__*/_jsxDEV("button", {
-              onClick: () => onDeleteEvent(ev.id),
-              "aria-label": "Excluir evento",
-              className: "flex-shrink-0",
-              style: {
-                color: T.mistDim
-              },
-              children: /*#__PURE__*/_jsxDEV(Trash2, {
-                size: 12
-              }, void 0, false)
-            }, void 0, false)]
-          }, ev.id, true);
-        })]
-      }, void 0, true), /*#__PURE__*/_jsxDEV("input", {
-        value: newEventTitle,
-        onChange: e => setNewEventTitle(e.target.value),
-        onKeyDown: e => {
-          if (e.key === 'Enter') onAddEvent();
-        },
-        placeholder: "Novo evento...",
-        className: "w-full text-sm px-3 py-2 rounded mb-2",
-        style: {
-          background: T.void,
-          color: T.white,
-          border: `1px solid ${T.steel}`
         }
-      }, void 0, false), /*#__PURE__*/_jsxDEV("div", {
-        className: "flex gap-2 mb-2 flex-wrap",
-        children: [/*#__PURE__*/_jsxDEV("select", {
-          value: newEventCourse,
-          onChange: e => setNewEventCourse(e.target.value),
-          className: "text-xs px-2 py-1.5 rounded",
-          style: {
-            background: T.void,
-            color: T.mist,
-            border: `1px solid ${T.steel}`
-          },
-          children: [/*#__PURE__*/_jsxDEV("option", {
-            value: "",
-            children: "Geral"
-          }, void 0, false), courses.map(c => /*#__PURE__*/_jsxDEV("option", {
-            value: c.id,
-            children: c.name
-          }, c.id, false))]
-        }, void 0, true), ['prova', 'entrega', 'outro'].map(t => /*#__PURE__*/_jsxDEV("button", {
-          onClick: () => setNewEventType(t),
-          className: "text-xs px-2.5 py-1.5 rounded",
-          style: {
-            background: newEventType === t ? T.gold : 'transparent',
-            color: newEventType === t ? T.void : T.mist,
-            border: `1px solid ${newEventType === t ? T.gold : T.steel}`
-          },
-          children: EVENT_TYPE_LABELS[t]
-        }, t, false))]
-      }, void 0, true), /*#__PURE__*/_jsxDEV("button", {
-        onClick: onAddEvent,
-        className: "w-full text-sm font-semibold py-2 rounded",
-        style: {
-          background: T.gold,
-          color: T.void
-        },
-        children: "Adicionar Evento"
-      }, void 0, false)]
-    }, void 0, true)]
-  }, void 0, true);
+      }, /*#__PURE__*/React.createElement(Trash2, {
+        size: 13
+      })));
+    }
+    return /*#__PURE__*/React.createElement("div", {
+      key: ev.id,
+      className: "flex items-center gap-2 text-xs p-1.5 rounded",
+      style: {
+        background: T.void
+      }
+    }, /*#__PURE__*/React.createElement("span", {
+      className: "block rounded-full flex-shrink-0",
+      style: {
+        width: 6,
+        height: 6,
+        background: eventColor(ev, courses)
+      }
+    }), /*#__PURE__*/React.createElement("span", {
+      className: "flex-1 min-w-0 truncate",
+      style: {
+        color: T.white
+      }
+    }, ev.title), /*#__PURE__*/React.createElement("span", {
+      className: "flex-shrink-0",
+      style: {
+        color: T.mistDim
+      }
+    }, EVENT_TYPE_LABELS[ev.type]), /*#__PURE__*/React.createElement("button", {
+      onClick: () => onDeleteEvent(ev.id),
+      "aria-label": "Excluir evento",
+      className: "flex-shrink-0",
+      style: {
+        color: T.mistDim
+      }
+    }, /*#__PURE__*/React.createElement(Trash2, {
+      size: 12
+    })));
+  })), /*#__PURE__*/React.createElement("input", {
+    value: newEventTitle,
+    onChange: e => setNewEventTitle(e.target.value),
+    onKeyDown: e => {
+      if (e.key === 'Enter') onAddEvent();
+    },
+    placeholder: "Novo evento...",
+    className: "w-full text-sm px-3 py-2 rounded mb-2",
+    style: {
+      background: T.void,
+      color: T.white,
+      border: `1px solid ${T.steel}`
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "flex gap-2 mb-2 flex-wrap"
+  }, /*#__PURE__*/React.createElement("select", {
+    value: newEventCourse,
+    onChange: e => setNewEventCourse(e.target.value),
+    className: "text-xs px-2 py-1.5 rounded",
+    style: {
+      background: T.void,
+      color: T.mist,
+      border: `1px solid ${T.steel}`
+    }
+  }, /*#__PURE__*/React.createElement("option", {
+    value: ""
+  }, "Geral"), courses.map(c => /*#__PURE__*/React.createElement("option", {
+    key: c.id,
+    value: c.id
+  }, c.name))), ['prova', 'entrega', 'outro'].map(t => /*#__PURE__*/React.createElement("button", {
+    key: t,
+    onClick: () => setNewEventType(t),
+    className: "text-xs px-2.5 py-1.5 rounded",
+    style: {
+      background: newEventType === t ? T.gold : 'transparent',
+      color: newEventType === t ? T.void : T.mist,
+      border: `1px solid ${newEventType === t ? T.gold : T.steel}`
+    }
+  }, EVENT_TYPE_LABELS[t]))), /*#__PURE__*/React.createElement("button", {
+    onClick: onAddEvent,
+    className: "w-full text-sm font-semibold py-2 rounded",
+    style: {
+      background: T.gold,
+      color: T.void
+    }
+  }, "Adicionar Evento")));
 }
 function StudyDashboard() {
   const [loaded, setLoaded] = useState(false);
@@ -2004,178 +1908,160 @@ function StudyDashboard() {
   const focusValue = Math.min(1, counters.totalFloors / 25);
   const disciplineLevel = Math.min(5, Math.floor(counters.totalTasksDone / 5) + 1);
   const disciplineValue = Math.min(1, counters.totalTasksDone / 25);
-  return /*#__PURE__*/_jsxDEV("div", {
+  return /*#__PURE__*/React.createElement("div", {
     className: "min-h-screen",
     style: {
       background: T.void,
       fontFamily: FONT_BODY
-    },
-    children: [/*#__PURE__*/_jsxDEV("header", {
-      className: "relative px-5 py-5 sm:px-8 sm:py-6",
-      style: {
-        background: `linear-gradient(to right, ${T.void}, ${T.midnight}, ${T.void})`,
-        borderBottom: `2px solid ${T.gold}55`,
-        clipPath: 'polygon(0 0, 100% 0, 100% 85%, 96% 100%, 0 100%)'
-      },
-      children: /*#__PURE__*/_jsxDEV("div", {
-        className: "flex items-start justify-between flex-wrap gap-3",
-        children: [/*#__PURE__*/_jsxDEV("div", {
-          children: [/*#__PURE__*/_jsxDEV("div", {
-            className: "flex items-center gap-2 text-xs sm:text-sm font-semibold uppercase",
-            style: {
-              color: T.gold,
-              letterSpacing: '0.3em',
-              fontFamily: FONT_DISPLAY
-            },
-            children: [/*#__PURE__*/_jsxDEV(Moon, {
-              size: 14
-            }, void 0, false), " S.E.E.S. · Divisão de Estudos"]
-          }, void 0, true), /*#__PURE__*/_jsxDEV("h1", {
-            className: "text-2xl sm:text-4xl font-bold mt-1",
-            style: {
-              color: T.white,
-              fontFamily: FONT_DISPLAY
-            },
-            children: [greeting, ", Tiago."]
-          }, void 0, true), /*#__PURE__*/_jsxDEV("p", {
-            className: "text-xs sm:text-sm mt-1",
-            style: {
-              color: T.mist
-            },
-            children: flavor
-          }, void 0, false)]
-        }, void 0, true), /*#__PURE__*/_jsxDEV("div", {
-          className: "text-right",
-          children: [/*#__PURE__*/_jsxDEV("div", {
-            className: "text-3xl sm:text-4xl font-bold",
-            style: {
-              color: T.gold,
-              fontFamily: FONT_MONO
-            },
-            children: timeString
-          }, void 0, false), /*#__PURE__*/_jsxDEV("div", {
-            className: "text-xs sm:text-sm uppercase",
-            style: {
-              color: T.mist,
-              letterSpacing: '0.08em'
-            },
-            children: dateString
-          }, void 0, false)]
-        }, void 0, true)]
-      }, void 0, true)
-    }, void 0, false), /*#__PURE__*/_jsxDEV("div", {
-      className: "grid grid-cols-3 gap-2 sm:gap-3 px-5 sm:px-8 py-4",
-      style: {
-        background: T.panel
-      },
-      children: [/*#__PURE__*/_jsxDEV(StatBar, {
-        icon: BookOpen,
-        label: "Conhecimento",
-        level: knowledgeLevel,
-        title: KNOWLEDGE_TITLES[knowledgeLevel - 1],
-        color: T.cyan,
-        value: knowledgeValue
-      }, void 0, false), /*#__PURE__*/_jsxDEV(StatBar, {
-        icon: Flame,
-        label: "Foco",
-        level: focusLevel,
-        title: FOCUS_TITLES[focusLevel - 1],
-        color: T.gold,
-        value: focusValue
-      }, void 0, false), /*#__PURE__*/_jsxDEV(StatBar, {
-        icon: TrendingUp,
-        label: "Disciplina",
-        level: disciplineLevel,
-        title: DISCIPLINE_TITLES[disciplineLevel - 1],
-        color: T.crimson,
-        value: disciplineValue
-      }, void 0, false)]
-    }, void 0, true), /*#__PURE__*/_jsxDEV("div", {
-      className: "px-4 sm:px-6 pt-4",
-      children: /*#__PURE__*/_jsxDEV(CalendarPanel, {
-        year: calendarYear,
-        month: calendarMonth,
-        todayKey: todayKey,
-        selectedDate: selectedDate,
-        events: events,
-        courses: courses,
-        onPrevMonth: handlePrevMonth,
-        onNextMonth: handleNextMonth,
-        onGoToday: handleGoToday,
-        onSelectDate: setSelectedDate,
-        newEventTitle: newEventTitle,
-        setNewEventTitle: setNewEventTitle,
-        newEventCourse: newEventCourse,
-        setNewEventCourse: setNewEventCourse,
-        newEventType: newEventType,
-        setNewEventType: setNewEventType,
-        onAddEvent: handleAddEvent,
-        onDeleteEvent: handleDeleteEvent
-      }, void 0, false)
-    }, void 0, false), /*#__PURE__*/_jsxDEV("main", {
-      className: "grid grid-cols-1 lg:grid-cols-3 gap-4 p-4 sm:p-6",
-      children: [/*#__PURE__*/_jsxDEV("div", {
-        className: "lg:col-span-2 space-y-3",
-        children: [courses.map(c => /*#__PURE__*/_jsxDEV(CourseCard, {
-          course: c,
-          onAddHours: handleAddHours,
-          onDelete: handleDeleteCourse,
-          canDelete: courses.length > 1
-        }, c.id, false)), showAddCourse ? /*#__PURE__*/_jsxDEV(AddCourseForm, {
-          suggestedArcana: nextArcana(courses),
-          onAdd: handleAddCourse,
-          onCancel: () => setShowAddCourse(false)
-        }, void 0, false) : /*#__PURE__*/_jsxDEV("button", {
-          onClick: () => setShowAddCourse(true),
-          className: "w-full flex items-center justify-center gap-2 text-sm font-semibold py-3 rounded",
-          style: {
-            border: `1px dashed ${T.steel}`,
-            color: T.mist
-          },
-          children: [/*#__PURE__*/_jsxDEV(Plus, {
-            size: 16
-          }, void 0, false), " Nova Disciplina"]
-        }, void 0, true)]
-      }, void 0, true), /*#__PURE__*/_jsxDEV("div", {
-        className: "lg:col-span-1",
-        children: /*#__PURE__*/_jsxDEV(TimerPanel, {
-          mode: mode,
-          durationMin: durationMin,
-          secondsLeft: secondsLeft,
-          isRunning: isRunning,
-          courses: courses,
-          selectedCourseId: selectedCourseId,
-          onToggleRunning: handleToggleRunning,
-          onReset: handleReset,
-          onChangeDuration: handleChangeDuration,
-          onSelectCourse: setSelectedCourseId,
-          floorToast: floorToast,
-          totalFloors: counters.totalFloors
-        }, void 0, false)
-      }, void 0, false), /*#__PURE__*/_jsxDEV("div", {
-        className: "lg:col-span-2",
-        children: /*#__PURE__*/_jsxDEV(TaskBoard, {
-          tasks: tasks,
-          courses: courses,
-          newTitle: newTaskTitle,
-          setNewTitle: setNewTaskTitle,
-          newCourse: newTaskCourse,
-          setNewCourse: setNewTaskCourse,
-          newPriority: newTaskPriority,
-          setNewPriority: setNewTaskPriority,
-          onAdd: handleAddTask,
-          onToggle: handleToggleTask,
-          onDelete: handleDeleteTask
-        }, void 0, false)
-      }, void 0, false), /*#__PURE__*/_jsxDEV("div", {
-        className: "lg:col-span-1",
-        children: /*#__PURE__*/_jsxDEV(PartyPanel, {}, void 0, false)
-      }, void 0, false)]
-    }, void 0, true)]
-  }, void 0, true);
+    }
+  }, /*#__PURE__*/React.createElement("header", {
+    className: "relative px-5 py-5 sm:px-8 sm:py-6",
+    style: {
+      background: `linear-gradient(to right, ${T.void}, ${T.midnight}, ${T.void})`,
+      borderBottom: `2px solid ${T.gold}55`,
+      clipPath: 'polygon(0 0, 100% 0, 100% 85%, 96% 100%, 0 100%)'
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-start justify-between flex-wrap gap-3"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2 text-xs sm:text-sm font-semibold uppercase",
+    style: {
+      color: T.gold,
+      letterSpacing: '0.3em',
+      fontFamily: FONT_DISPLAY
+    }
+  }, /*#__PURE__*/React.createElement(Moon, {
+    size: 14
+  }), " S.E.E.S. · Divisão de Estudos"), /*#__PURE__*/React.createElement("h1", {
+    className: "text-2xl sm:text-4xl font-bold mt-1",
+    style: {
+      color: T.white,
+      fontFamily: FONT_DISPLAY
+    }
+  }, greeting, ", Tiago."), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs sm:text-sm mt-1",
+    style: {
+      color: T.mist
+    }
+  }, flavor)), /*#__PURE__*/React.createElement("div", {
+    className: "text-right"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "text-3xl sm:text-4xl font-bold",
+    style: {
+      color: T.gold,
+      fontFamily: FONT_MONO
+    }
+  }, timeString), /*#__PURE__*/React.createElement("div", {
+    className: "text-xs sm:text-sm uppercase",
+    style: {
+      color: T.mist,
+      letterSpacing: '0.08em'
+    }
+  }, dateString)))), /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-3 gap-2 sm:gap-3 px-5 sm:px-8 py-4",
+    style: {
+      background: T.panel
+    }
+  }, /*#__PURE__*/React.createElement(StatBar, {
+    icon: BookOpen,
+    label: "Conhecimento",
+    level: knowledgeLevel,
+    title: KNOWLEDGE_TITLES[knowledgeLevel - 1],
+    color: T.cyan,
+    value: knowledgeValue
+  }), /*#__PURE__*/React.createElement(StatBar, {
+    icon: Flame,
+    label: "Foco",
+    level: focusLevel,
+    title: FOCUS_TITLES[focusLevel - 1],
+    color: T.gold,
+    value: focusValue
+  }), /*#__PURE__*/React.createElement(StatBar, {
+    icon: TrendingUp,
+    label: "Disciplina",
+    level: disciplineLevel,
+    title: DISCIPLINE_TITLES[disciplineLevel - 1],
+    color: T.crimson,
+    value: disciplineValue
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "px-4 sm:px-6 pt-4"
+  }, /*#__PURE__*/React.createElement(CalendarPanel, {
+    year: calendarYear,
+    month: calendarMonth,
+    todayKey: todayKey,
+    selectedDate: selectedDate,
+    events: events,
+    courses: courses,
+    onPrevMonth: handlePrevMonth,
+    onNextMonth: handleNextMonth,
+    onGoToday: handleGoToday,
+    onSelectDate: setSelectedDate,
+    newEventTitle: newEventTitle,
+    setNewEventTitle: setNewEventTitle,
+    newEventCourse: newEventCourse,
+    setNewEventCourse: setNewEventCourse,
+    newEventType: newEventType,
+    setNewEventType: setNewEventType,
+    onAddEvent: handleAddEvent,
+    onDeleteEvent: handleDeleteEvent
+  })), /*#__PURE__*/React.createElement("main", {
+    className: "grid grid-cols-1 lg:grid-cols-3 gap-4 p-4 sm:p-6"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "lg:col-span-2 space-y-3"
+  }, courses.map(c => /*#__PURE__*/React.createElement(CourseCard, {
+    key: c.id,
+    course: c,
+    onAddHours: handleAddHours,
+    onDelete: handleDeleteCourse,
+    canDelete: courses.length > 1
+  })), showAddCourse ? /*#__PURE__*/React.createElement(AddCourseForm, {
+    suggestedArcana: nextArcana(courses),
+    onAdd: handleAddCourse,
+    onCancel: () => setShowAddCourse(false)
+  }) : /*#__PURE__*/React.createElement("button", {
+    onClick: () => setShowAddCourse(true),
+    className: "w-full flex items-center justify-center gap-2 text-sm font-semibold py-3 rounded",
+    style: {
+      border: `1px dashed ${T.steel}`,
+      color: T.mist
+    }
+  }, /*#__PURE__*/React.createElement(Plus, {
+    size: 16
+  }), " Nova Disciplina")), /*#__PURE__*/React.createElement("div", {
+    className: "lg:col-span-1"
+  }, /*#__PURE__*/React.createElement(TimerPanel, {
+    mode: mode,
+    durationMin: durationMin,
+    secondsLeft: secondsLeft,
+    isRunning: isRunning,
+    courses: courses,
+    selectedCourseId: selectedCourseId,
+    onToggleRunning: handleToggleRunning,
+    onReset: handleReset,
+    onChangeDuration: handleChangeDuration,
+    onSelectCourse: setSelectedCourseId,
+    floorToast: floorToast,
+    totalFloors: counters.totalFloors
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "lg:col-span-2"
+  }, /*#__PURE__*/React.createElement(TaskBoard, {
+    tasks: tasks,
+    courses: courses,
+    newTitle: newTaskTitle,
+    setNewTitle: setNewTaskTitle,
+    newCourse: newTaskCourse,
+    setNewCourse: setNewTaskCourse,
+    newPriority: newTaskPriority,
+    setNewPriority: setNewTaskPriority,
+    onAdd: handleAddTask,
+    onToggle: handleToggleTask,
+    onDelete: handleDeleteTask
+  })), /*#__PURE__*/React.createElement("div", {
+    className: "lg:col-span-1"
+  }, /*#__PURE__*/React.createElement(PartyPanel, null))));
 }
 const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(/*#__PURE__*/_jsxDEV(StudyDashboard, {}, void 0, false));
+root.render(/*#__PURE__*/React.createElement(StudyDashboard, null));
 
 </script>
 </body>
